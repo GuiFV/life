@@ -166,8 +166,9 @@ DATABASES = {
     "default": config("DATABASE_URL", default=default_dburl, cast=dburl),
 }
 
-if config('DATABASE_URL', default=''):
-    DATABASES['default']['ENGINE'] = 'django.db.backends.postgresql_psycopg2'
+# dj-database-url sets the engine from the url scheme (postgres:// gives
+# django.db.backends.postgresql, backed by psycopg 3). The old
+# postgresql_psycopg2 alias was removed in django 3.0.
 
 
 # Password validation
