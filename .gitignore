@@ -10,3 +10,6 @@ staticfiles
 .ipynb_checkpoints/
 refs
 .claude/
+# coverage
+.coverage
+htmlcov/
